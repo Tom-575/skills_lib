@@ -1,0 +1,8 @@
+vendored/
+.claude/
+.workbuddy/
+.env
+.env.*
+!.env.example
+Thumbs.db
+Desktop.ini

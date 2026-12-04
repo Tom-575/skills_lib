@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "updated": "2026-12-04",
+  "defaults": {
+    "clone_root": "vendored",
+    "status": "indexed"
+  },
+  "repos": [
+    {
+      "id": "cursor-pstack",
+      "name": "pstack",
+      "source": "https://github.com/cursor/plugins",
+      "subpath": "pstack",
+      "catalog": "catalog/cursor-pstack.md",
+      "clone_path": "vendored/cursor-plugins",
+      "version": "0.15.51",
+      "license": "MIT",
+      "bucket": "installed",
+      "status": "indexed",
+      "skill_count": "about 39 skills plus 24 principles",
+      "install": {
+        "cursor": "/add-plugin pstack",
+        "claude_code": "/plugin marketplace add cursor/plugins; /plugin install pstack@cursor-plugins"
+      },
+      "notes": "Third-party marketplace does not auto-update in Claude Code by default. Requires cursor-team-kit for deslop/control-cli/control-ui."
+    },
+    {
+      "id": "mattpocock-skills",
+      "name": "Skills For Real Engineers",
+      "source": "https://github.com/mattpocock/skills",
+      "subpath": null,
+      "catalog": "catalog/mattpocock-skills.md",
+      "clone_path": "vendored/mattpocock-skills",
+      "version": "v1.3",
+      "license": "MIT",
+      "bucket": "installed",
+      "status": "indexed",
+      "skill_count": "27 stable",
+      "install": {
+        "claude_code": "claude plugin install mattpocock-skills@claude-plugins-official",
+        "codex": "codex plugin marketplace add mattpocock/skills; codex plugin add mattpocock-skills@mattpocock",
+        "copilot": "copilot plugin marketplace add mattpocock/skills; copilot plugin install mattpocock-skills@mattpocock",
+        "skills_sh": "npx skills@latest add mattpocock/skills -a <agent>"
+      },
+      "notes": "Pick plugin (auto-update) or skills.sh (editable copy), not both for the same agent. Run /setup-matt-pocock-skills once per consuming repo."
+    },
+    {
+      "id": "addyosmani-agent-skills",
+      "name": "Agent Skills",
+      "source": "https://github.com/addyosmani/agent-skills",
+      "subpath": null,
+      "catalog": "catalog/addyosmani-agent-skills.md",
+      "clone_path": "vendored/addyosmani-agent-skills",
+      "version": "0.6.19",
+      "license": "MIT",
+      "bucket": "installed",
+      "status": "indexed",
+      "skill_count": 26,
+      "install": {
+        "skills_sh": "npx skills add addyosmani/agent-skills",
+        "claude_code": "/plugin marketplace add addyosmani/agent-skills; /plugin install agent-skills@addy-agent-skills",
+        "codex": "codex plugin marketplace add addyosmani/agent-skills; codex plugin add agent-skills@agent-skills",
+        "gemini": "gemini skills install https://github.com/addyosmani/agent-skills.git --path skills"
+      },
+      "notes": "If GitHub SSH auth fails on Windows, set git config --global url.\"https://github.com/\".insteadOf git@github.com:"
+    }
+  ]
+}
