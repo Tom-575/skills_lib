@@ -18,31 +18,35 @@ npx skills add Tom-575/skills_lib --skill skills-lib -g -y
 npx skills add Tom-575/skills_lib --skill home-repo-setup -g -y
 ```
 
-或克隆后把 `skills/` 投递到目标目录（Windows 目录 junction）：
+或克隆后用统一脚本把 skill 投递到目标目录（Windows 目录 junction）：
 
 ```powershell
 git clone --depth 1 https://github.com/Tom-575/skills_lib.git
-./scripts/deliver.ps1 -TargetDir <你的 skills 目录>
-./scripts/deliver.ps1 -TargetDir <你的 skills 目录> -Skills cli-anything
+./scripts/skills-lib.ps1 install -TargetDir <你的 skills 目录>
+./scripts/skills-lib.ps1 install -TargetDir <你的 skills 目录> -Skills cli-anything
 ```
 
-其他项目只需工作准则时，直接复制本仓库 `AGENTS.md`。
+其他项目只需工作准则时，直接复制本仓库 `AGENTS.md`，或用脚本同步：`./scripts/skills-lib.ps1 sync -Project <项目根目录>`。
 
-## 本仓库的更新与同步
+## 统一脚本
+
+`scripts/skills-lib.ps1` 是四个分支的统一入口：
 
 ```powershell
-# 拉取最新内容并把全部 skill 投递到目标目录
-./scripts/update.ps1 -TargetDir <你的 skills 目录>
+# 安装：把 skill junction 到目标 skills 目录（默认全部，-Skills 可指定逗号分隔的名字）
+./scripts/skills-lib.ps1 install -TargetDir <目录> [-Skills cli-anything,skills-lib]
 
-# 同时按 registry.json 拉取或更新 vendored/ 下的上游 clone
-./scripts/update.ps1 -TargetDir <你的 skills 目录> -WithVendored
+# 更新：拉取 skills_lib，可选同步 vendored 上游 clone，并重新投递
+./scripts/skills-lib.ps1 update [-TargetDir <目录>] [-WithVendored] [-Proxy http://127.0.0.1:7897]
 
-# 只更新 vendored 上游 clone
-./scripts/sync.ps1
+# 同步：把根 AGENTS.md 复制到目标项目根目录
+./scripts/skills-lib.ps1 sync -Project <项目根目录>
 
-# 直连 GitHub 失败时走代理
-./scripts/update.ps1 -TargetDir <你的 skills 目录> -Proxy http://127.0.0.1:7897
+# 维护：校验 registry.json、catalog 文件、CATALOG.md 与 skills/ 一致性
+./scripts/skills-lib.ps1 maintain
 ```
+
+只更新 vendored 上游 clone 仍可用 `./scripts/sync.ps1`。
 
 ## 可用 skill
 
@@ -51,6 +55,7 @@ git clone --depth 1 https://github.com/Tom-575/skills_lib.git
 | `skills/skills-lib` | 本仓库导航：会话开始读什么、其他仓库在哪、维护规则 |
 | `skills/cli-anything` | 把软件或系统仓库变成 agent 原生 CLI 的 7 阶段生成器（复制自 HKUDS/CLI-Anything，Apache-2.0） |
 | `skills/home-repo-setup` | Home Repo 搭建与只读审计 |
+| `skills/writing-for-agents` | 面向 agent 的文档写作规范（复制自 mattpocock/skills，MIT） |
 
 ## 目录结构
 
@@ -63,7 +68,7 @@ skills_lib/
 ├── skills/            自有 skill 的唯一副本
 ├── vendored/          上游 clone（gitignore，只读）
 ├── registry.json      机器可读清单：来源 / 安装 / 投递
-├── scripts/           deliver.ps1 / update.ps1 / sync.ps1
+├── scripts/           skills-lib.ps1（统一入口）/ sync.ps1
 ├── docs/              跨项目术语、规范、ADR、仓库指针
 └── test-artifacts/    中间产物（gitignore）
 ```
