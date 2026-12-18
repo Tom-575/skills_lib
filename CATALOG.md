@@ -5,8 +5,8 @@
 | ID | 名称 | 用途 | 版本 | 许可 | 状态 | 详情 |
 |---|---|---|---|---|---|---|
 | `cursor-pstack` | pstack | Cursor 工程工作流插件，22 个 playbook + 24 条原则 | 0.15.51 | MIT | 已收录，未安装 | [catalog/cursor-pstack.md](catalog/cursor-pstack.md) |
-| `mattpocock-skills` | Skills For Real Engineers | 小而可组合的工程 skill，27 个稳定 skill | v1.3 系列 | MIT | 已收录，未安装 | [catalog/mattpocock-skills.md](catalog/mattpocock-skills.md) |
-| `addyosmani-agent-skills` | Agent Skills | 覆盖 Define→Ship 全生命周期的 26 个生产级 skill | 0.6.19 | MIT | 已安装 2026-12-07（DSH 用户级） | [catalog/addyosmani-agent-skills.md](catalog/addyosmani-agent-skills.md) |
+| `mattpocock-skills` | Skills For Real Engineers | 小而可组合的工程 skill，27 个稳定 skill | v1.3 系列 | MIT | 已安装 2026-12-18（Trae 全局） | [catalog/mattpocock-skills.md](catalog/mattpocock-skills.md) |
+| `addyosmani-agent-skills` | Agent Skills | 覆盖 Define→Ship 全生命周期的 26 个生产级 skill | 0.6.19 | MIT | 已安装 2026-12-07（DSH 用户级）、2026-12-18（Trae 全局） | [catalog/addyosmani-agent-skills.md](catalog/addyosmani-agent-skills.md) |
 | `cli-anything` | CLI-Anything | 给专业软件生成 agent 原生 CLI 的 7 阶段生成器 + CLI-Hub 包管理器 | 跟随 main（生成器已复制） | Apache-2.0 | 已收录，生成器已收为自有 `skills/cli-anything/` | [catalog/cli-anything.md](catalog/cli-anything.md) |
 
 状态说明：`已收录，未安装` 表示只登记索引，尚未在本机投递。安装后把状态改为 `已安装` 并记下日期。

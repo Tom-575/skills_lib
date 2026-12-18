@@ -52,7 +52,8 @@ git clone --depth 1 https://github.com/Tom-575/skills_lib.git
 
 | Skill | 说明 |
 |---|---|
-| `skills/skills-lib` | 本仓库导航：会话开始读什么、其他仓库在哪、维护规则 |
+| `skills/skills-lib` | 本仓库导航与统一操作入口（安装/更新/同步/维护） |
+| `skills/writing-for-agents` | 面向 agent 的文档写作规范：skill、AGENTS.md、CLAUDE.md 的写法（复制自 mattpocock/skills，MIT） |
 | `skills/cli-anything` | 把软件或系统仓库变成 agent 原生 CLI 的 7 阶段生成器（复制自 HKUDS/CLI-Anything，Apache-2.0） |
 | `skills/home-repo-setup` | Home Repo 搭建与只读审计 |
 | `skills/writing-for-agents` | 面向 agent 的文档写作规范（复制自 mattpocock/skills，MIT） |

@@ -7,7 +7,7 @@
 - **版本**：v1.3 系列（CHANGELOG 由 changeset 管理）
 - **官网**：https://aihero.dev/skills
 - **录入日期**：2026-12-04
-- **状态**：已收录，未安装
+- **状态**：已安装 2026-12-18（Trae 全局 `~/.trae-cn/skills`）
 - **分桶**：installed
 - **本地 clone 路径**：`vendored/mattpocock-skills`
 
@@ -67,3 +67,4 @@ skills/
 - 插件（自动更新、只读）与 skills.sh（可编辑、手动更新）二选一，同一个 agent 两种都装会导致 skill 重复。
 - 官网列 27 个稳定 skill；仓库里还有 `in-progress` bucket，不计入稳定清单。
 - Home Repo Pattern 原文：https://www.aihero.dev/the-home-repo-pattern
+- `writing-for-agents` 已复制为 skills_lib 自有可投递副本（`skills/writing-for-agents`），`vendored/` 保持只读。
