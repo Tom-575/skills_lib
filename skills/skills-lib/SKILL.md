@@ -1,37 +1,57 @@
 ---
 name: skills-lib
-description: skills_lib Home Repo 的会话入口与导航。说明仓库定位、会话开始时读什么、已录入的外部 skill 仓库位置、仓库工作规则与按任务查哪份文档。在 skills_lib 仓库内维护 catalog/registry、同步或安装 skill 时使用。
+description: skills_lib skill 枢纽的统一入口。在任意项目安装或更新 skill、同步 AGENTS.md，以及在 skills_lib 仓库内收录或维护 skill、更新 catalog/registry 与 vendored 上游、提交推送时使用。
 ---
 
-# skills_lib（Home Repo 导航）
+# skills_lib
 
-这是 `skills_lib`：一个 Home Repo，不是 skill 文件的堆放处。所有 agent 会话从这里启动。
+`skills_lib` 是跨项目 skill 枢纽：`skills/` 是自有 skill 的唯一副本，`catalog/` 是外部 skill 仓库索引，根 `AGENTS.md` 是通用工作准则模板。仓库源 https://github.com/Tom-575/skills_lib。
 
-## 会话开始时
+## 会话开始
 
-1. 先读 `CATALOG.md`（总索引），只打开当前任务相关的 `catalog/*.md`，不要一次读完所有条目。
-2. 需要知道「装了什么、装在哪」时读 `registry.json`。
-3. 要改某个 skill 时才进入 `skills/`；外部 skill 仓库在 `vendored/`，只读。
+1. 读 `CATALOG.md`，只打开与当前任务相关的 `catalog/*.md`。
+2. 确认装了什么、装在哪时读 `registry.json`。
+3. 要改 skill 才进 `skills/`；`vendored/` 只读。
 
-## Other Repos（已录入的外部 skill 仓库）
+已录入的外部仓库（细节见对应 `catalog/*.md`）：
 
-- **pstack**（poteto 的 Cursor 工程工作流插件）：`vendored/cursor-plugins`，源 https://github.com/cursor/plugins/tree/main/pstack → `catalog/cursor-pstack.md`
-- **mattpocock/skills**（Skills For Real Engineers）：`vendored/mattpocock-skills`，源 https://github.com/mattpocock/skills → `catalog/mattpocock-skills.md`
-- **addyosmani/agent-skills**（生产级工程技能包）：`vendored/addyosmani-agent-skills`，源 https://github.com/addyosmani/agent-skills → `catalog/addyosmani-agent-skills.md`
-- **cli-anything**（软件/系统转 agent 原生 CLI 生成器）：自有副本 `skills/cli-anything`，源 https://github.com/HKUDS/CLI-Anything → `catalog/cli-anything.md`
+- pstack → `catalog/cursor-pstack.md`（本地 `vendored/cursor-plugins`）
+- mattpocock/skills → `catalog/mattpocock-skills.md`
+- addyosmani/agent-skills → `catalog/addyosmani-agent-skills.md`
+- cli-anything → `catalog/cli-anything.md`（生成器已复制为自有 `skills/cli-anything`）
 
-每个条目的本地 clone 路径写在 `registry.json` 的 `clone_path` 字段。路径不存在时按需 clone；已存在则直接读取，不要重复 clone。
+## 操作分支
 
-## 工作规则
+首次在新环境使用前，先全局装本 skill：`npx skills add Tom-575/skills_lib --skill skills-lib -g -y`。
 
-- 外部仓库在 `vendored/` 中只读，不改、不提交。要改某个 skill 时先复制进 `skills/`，并在 `CATALOG.md` 里标记为自有。
-- 同一个 agent 不要既装插件又复制同名 skill 文件，否则 skill 会出现两份。
-- 不读取 `.env` 及其他密钥文件，也不把它们写进任何索引。
-- 新增收录按 `catalog/_template.md` 建条目，同时更新 `CATALOG.md` 和 `registry.json`。
-- `docs/glossary.md` 是本仓库术语的权威来源；消费项目的术语表不在本仓库维护。
+### 安装 skill 到项目
 
-## 何时读什么
+1. 确认 `skills/<name>/SKILL.md` 存在；不存在先走「维护 skills_lib」。
+2. 项目根执行 `npx skills add Tom-575/skills_lib --skill <name> -g -y`；或本机仓库执行 `./scripts/deliver.ps1 -TargetDir <项目 skills 目录> -Skills <name>`。
+3. 完成条件：目标目录有 `<name>/SKILL.md`，agent 能列出该 skill。
 
-- 选 skill / 判断适用场景 → `CATALOG.md` → 对应 `catalog/*.md`
-- 安装、更新、clone → `registry.json` + `scripts/sync.ps1`
-- 写自己的 skill → `skills/` 与 `skills/_inbox/`
+### 更新项目里的 skill
+
+1. 更新仓库：`git pull --ff-only`；直连失败用 `./scripts/update.ps1 -TargetDir <目录> -Proxy http://127.0.0.1:7897`。
+2. 重跑安装命令覆盖目标。
+3. 完成条件：目标 skill 内容与 `skills/<name>` 一致。
+
+### 同步 AGENTS.md 到项目
+
+1. 把仓库根 `AGENTS.md` 复制到项目根；只同步通用准则，项目专属导航留在项目自己的 skill 或文档。
+2. 完成条件：项目 `AGENTS.md` 与源文件一致。
+
+### 维护 skills_lib
+
+- 新增自有 skill：`skills/<name>/SKILL.md`；草稿放 `skills/_inbox/`。
+- 新增外部仓库：按 `catalog/_template.md` 建 `catalog/<id>.md`，同步更新 `CATALOG.md` 与 `registry.json`。
+- 修改外部 skill：先复制到 `skills/`，在 `CATALOG.md` 标为自有；`vendored/` 保持只读。
+- 更新上游 clone：`./scripts/sync.ps1`。
+- 提交推送：提交信息用 `type(scope): subject`，直连失败加代理 `127.0.0.1:7897`。
+- 完成条件：`registry.json` 可解析，`CATALOG.md` 与 `skills/` 内容一致。
+
+## 规则
+
+- `vendored/`、`.env*` 不读不改；密钥不写进任何索引。
+- 同一 agent 不既装插件又复制同名 skill，避免出现两份。
+- 命令细节以 `README.md` 与 `scripts/` 为准。
