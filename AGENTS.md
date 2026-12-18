@@ -32,6 +32,7 @@
 
 skill 按 description 自动触发；不知道用哪个时先问路由器：
 
+- 本仓库导航 → `skills-lib`
 - pstack → `poteto-mode`
 - mattpocock/skills → `ask-matt`
 - addyosmani/agent-skills → `using-agent-skills`
