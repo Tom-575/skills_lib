@@ -1,18 +1,88 @@
 {
-    "name":  "registry.json",
-    "path":  "registry.json",
-    "sha":  "57b4610c7974490231d76c098c11bea0dbb85962",
-    "size":  2831,
-    "url":  "https://api.github.com/repos/Tom-575/skills_lib/contents/registry.json?ref=master",
-    "html_url":  "https://github.com/Tom-575/skills_lib/blob/master/registry.json",
-    "git_url":  "https://api.github.com/repos/Tom-575/skills_lib/git/blobs/57b4610c7974490231d76c098c11bea0dbb85962",
-    "download_url":  "https://raw.githubusercontent.com/Tom-575/skills_lib/master/registry.json?token=CXBUNUTFLCLPDULP5JZW45DLC2BBDAA",
-    "type":  "file",
-    "content":  "ewogICJ2ZXJzaW9uIjogMSwKICAidXBkYXRlZCI6ICIyMDI2LTEyLTA0IiwK\nICAiZGVmYXVsdHMiOiB7CiAgICAiY2xvbmVfcm9vdCI6ICJ2ZW5kb3JlZCIs\nCiAgICAic3RhdHVzIjogImluZGV4ZWQiCiAgfSwKICAicmVwb3MiOiBbCiAg\nICB7CiAgICAgICJpZCI6ICJjdXJzb3ItcHN0YWNrIiwKICAgICAgIm5hbWUi\nOiAicHN0YWNrIiwKICAgICAgInNvdXJjZSI6ICJodHRwczovL2dpdGh1Yi5j\nb20vY3Vyc29yL3BsdWdpbnMiLAogICAgICAic3VicGF0aCI6ICJwc3RhY2si\nLAogICAgICAiY2F0YWxvZyI6ICJjYXRhbG9nL2N1cnNvci1wc3RhY2subWQi\nLAogICAgICAiY2xvbmVfcGF0aCI6ICJ2ZW5kb3JlZC9jdXJzb3ItcGx1Z2lu\ncyIsCiAgICAgICJ2ZXJzaW9uIjogIjAuMTUuNTEiLAogICAgICAibGljZW5z\nZSI6ICJNSVQiLAogICAgICAiYnVja2V0IjogImluc3RhbGxlZCIsCiAgICAg\nICJzdGF0dXMiOiAiaW5kZXhlZCIsCiAgICAgICJza2lsbF9jb3VudCI6ICJh\nYm91dCAzOSBza2lsbHMgcGx1cyAyNCBwcmluY2lwbGVzIiwKICAgICAgImlu\nc3RhbGwiOiB7CiAgICAgICAgImN1cnNvciI6ICIvYWRkLXBsdWdpbiBwc3Rh\nY2siLAogICAgICAgICJjbGF1ZGVfY29kZSI6ICIvcGx1Z2luIG1hcmtldHBs\nYWNlIGFkZCBjdXJzb3IvcGx1Z2luczsgL3BsdWdpbiBpbnN0YWxsIHBzdGFj\na0BjdXJzb3ItcGx1Z2lucyIKICAgICAgfSwKICAgICAgIm5vdGVzIjogIlRo\naXJkLXBhcnR5IG1hcmtldHBsYWNlIGRvZXMgbm90IGF1dG8tdXBkYXRlIGlu\nIENsYXVkZSBDb2RlIGJ5IGRlZmF1bHQuIFJlcXVpcmVzIGN1cnNvci10ZWFt\nLWtpdCBmb3IgZGVzbG9wL2NvbnRyb2wtY2xpL2NvbnRyb2wtdWkuIgogICAg\nfSwKICAgIHsKICAgICAgImlkIjogIm1hdHRwb2NvY2stc2tpbGxzIiwKICAg\nICAgIm5hbWUiOiAiU2tpbGxzIEZvciBSZWFsIEVuZ2luZWVycyIsCiAgICAg\nICJzb3VyY2UiOiAiaHR0cHM6Ly9naXRodWIuY29tL21hdHRwb2NvY2svc2tp\nbGxzIiwKICAgICAgInN1YnBhdGgiOiBudWxsLAogICAgICAiY2F0YWxvZyI6\nICJjYXRhbG9nL21hdHRwb2NvY2stc2tpbGxzLm1kIiwKICAgICAgImNsb25l\nX3BhdGgiOiAidmVuZG9yZWQvbWF0dHBvY29jay1za2lsbHMiLAogICAgICAi\ndmVyc2lvbiI6ICJ2MS4zIiwKICAgICAgImxpY2Vuc2UiOiAiTUlUIiwKICAg\nICAgImJ1Y2tldCI6ICJpbnN0YWxsZWQiLAogICAgICAic3RhdHVzIjogImlu\nZGV4ZWQiLAogICAgICAic2tpbGxfY291bnQiOiAiMjcgc3RhYmxlIiwKICAg\nICAgImluc3RhbGwiOiB7CiAgICAgICAgImNsYXVkZV9jb2RlIjogImNsYXVk\nZSBwbHVnaW4gaW5zdGFsbCBtYXR0cG9jb2NrLXNraWxsc0BjbGF1ZGUtcGx1\nZ2lucy1vZmZpY2lhbCIsCiAgICAgICAgImNvZGV4IjogImNvZGV4IHBsdWdp\nbiBtYXJrZXRwbGFjZSBhZGQgbWF0dHBvY29jay9za2lsbHM7IGNvZGV4IHBs\ndWdpbiBhZGQgbWF0dHBvY29jay1za2lsbHNAbWF0dHBvY29jayIsCiAgICAg\nICAgImNvcGlsb3QiOiAiY29waWxvdCBwbHVnaW4gbWFya2V0cGxhY2UgYWRk\nIG1hdHRwb2NvY2svc2tpbGxzOyBjb3BpbG90IHBsdWdpbiBpbnN0YWxsIG1h\ndHRwb2NvY2stc2tpbGxzQG1hdHRwb2NvY2siLAogICAgICAgICJza2lsbHNf\nc2giOiAibnB4IHNraWxsc0BsYXRlc3QgYWRkIG1hdHRwb2NvY2svc2tpbGxz\nIC1hIDxhZ2VudD4iCiAgICAgIH0sCiAgICAgICJub3RlcyI6ICJQaWNrIHBs\ndWdpbiAoYXV0by11cGRhdGUpIG9yIHNraWxscy5zaCAoZWRpdGFibGUgY29w\neSksIG5vdCBib3RoIGZvciB0aGUgc2FtZSBhZ2VudC4gUnVuIC9zZXR1cC1t\nYXR0LXBvY29jay1za2lsbHMgb25jZSBwZXIgY29uc3VtaW5nIHJlcG8uIgog\nICAgfSwKICAgIHsKICAgICAgImlkIjogImFkZHlvc21hbmktYWdlbnQtc2tp\nbGxzIiwKICAgICAgIm5hbWUiOiAiQWdlbnQgU2tpbGxzIiwKICAgICAgInNv\ndXJjZSI6ICJodHRwczovL2dpdGh1Yi5jb20vYWRkeW9zbWFuaS9hZ2VudC1z\na2lsbHMiLAogICAgICAic3VicGF0aCI6IG51bGwsCiAgICAgICJjYXRhbG9n\nIjogImNhdGFsb2cvYWRkeW9zbWFuaS1hZ2VudC1za2lsbHMubWQiLAogICAg\nICAiY2xvbmVfcGF0aCI6ICJ2ZW5kb3JlZC9hZGR5b3NtYW5pLWFnZW50LXNr\naWxscyIsCiAgICAgICJ2ZXJzaW9uIjogIjAuNi4xOSIsCiAgICAgICJsaWNl\nbnNlIjogIk1JVCIsCiAgICAgICJidWNrZXQiOiAiaW5zdGFsbGVkIiwKICAg\nICAgInN0YXR1cyI6ICJpbmRleGVkIiwKICAgICAgInNraWxsX2NvdW50Ijog\nMjYsCiAgICAgICJpbnN0YWxsIjogewogICAgICAgICJza2lsbHNfc2giOiAi\nbnB4IHNraWxscyBhZGQgYWRkeW9zbWFuaS9hZ2VudC1za2lsbHMiLAogICAg\nICAgICJjbGF1ZGVfY29kZSI6ICIvcGx1Z2luIG1hcmtldHBsYWNlIGFkZCBh\nZGR5b3NtYW5pL2FnZW50LXNraWxsczsgL3BsdWdpbiBpbnN0YWxsIGFnZW50\nLXNraWxsc0BhZGR5LWFnZW50LXNraWxscyIsCiAgICAgICAgImNvZGV4Ijog\nImNvZGV4IHBsdWdpbiBtYXJrZXRwbGFjZSBhZGQgYWRkeW9zbWFuaS9hZ2Vu\ndC1za2lsbHM7IGNvZGV4IHBsdWdpbiBhZGQgYWdlbnQtc2tpbGxzQGFnZW50\nLXNraWxscyIsCiAgICAgICAgImdlbWluaSI6ICJnZW1pbmkgc2tpbGxzIGlu\nc3RhbGwgaHR0cHM6Ly9naXRodWIuY29tL2FkZHlvc21hbmkvYWdlbnQtc2tp\nbGxzLmdpdCAtLXBhdGggc2tpbGxzIgogICAgICB9LAogICAgICAibm90ZXMi\nOiAiSWYgR2l0SHViIFNTSCBhdXRoIGZhaWxzIG9uIFdpbmRvd3MsIHNldCBn\naXQgY29uZmlnIC0tZ2xvYmFsIHVybC5cImh0dHBzOi8vZ2l0aHViLmNvbS9c\nIi5pbnN0ZWFkT2YgZ2l0QGdpdGh1Yi5jb206IgogICAgfQogIF0KfQo=\n",
-    "encoding":  "base64",
-    "_links":  {
-                   "self":  "https://api.github.com/repos/Tom-575/skills_lib/contents/registry.json?ref=master",
-                   "git":  "https://api.github.com/repos/Tom-575/skills_lib/git/blobs/57b4610c7974490231d76c098c11bea0dbb85962",
-                   "html":  "https://github.com/Tom-575/skills_lib/blob/master/registry.json"
-               }
+  "version": 1,
+  "updated": "2026-12-18",
+  "defaults": {
+    "clone_root": "vendored",
+    "status": "indexed"
+  },
+  "repos": [
+    {
+      "id": "cursor-pstack",
+      "name": "pstack",
+      "source": "https://github.com/cursor/plugins",
+      "subpath": "pstack",
+      "catalog": "catalog/cursor-pstack.md",
+      "clone_path": "vendored/cursor-plugins",
+      "version": "0.15.51",
+      "license": "MIT",
+      "bucket": "installed",
+      "status": "indexed",
+      "skill_count": "about 39 skills plus 24 principles",
+      "install": {
+        "cursor": "/add-plugin pstack",
+        "claude_code": "/plugin marketplace add cursor/plugins; /plugin install pstack@cursor-plugins"
+      },
+      "notes": "Third-party marketplace does not auto-update in Claude Code by default. Requires cursor-team-kit for deslop/control-cli/control-ui."
+    },
+    {
+      "id": "mattpocock-skills",
+      "name": "Skills For Real Engineers",
+      "source": "https://github.com/mattpocock/skills",
+      "subpath": null,
+      "catalog": "catalog/mattpocock-skills.md",
+      "clone_path": "vendored/mattpocock-skills",
+      "version": "v1.3",
+      "license": "MIT",
+      "bucket": "installed",
+      "status": "indexed",
+      "skill_count": "27 stable",
+      "install": {
+        "claude_code": "claude plugin install mattpocock-skills@claude-plugins-official",
+        "codex": "codex plugin marketplace add mattpocock/skills; codex plugin add mattpocock-skills@mattpocock",
+        "copilot": "copilot plugin marketplace add mattpocock/skills; copilot plugin install mattpocock-skills@mattpocock",
+        "skills_sh": "npx skills@latest add mattpocock/skills -a <agent>"
+      },
+      "notes": "Pick plugin (auto-update) or skills.sh (editable copy), not both for the same agent. Run /setup-matt-pocock-skills once per consuming repo."
+    },
+    {
+      "id": "addyosmani-agent-skills",
+      "name": "Agent Skills",
+      "source": "https://github.com/addyosmani/agent-skills",
+      "subpath": null,
+      "catalog": "catalog/addyosmani-agent-skills.md",
+      "clone_path": "vendored/addyosmani-agent-skills",
+      "version": "0.6.19",
+      "license": "MIT",
+      "bucket": "installed",
+      "status": "indexed",
+      "skill_count": 26,
+      "install": {
+        "skills_sh": "npx skills add addyosmani/agent-skills",
+        "claude_code": "/plugin marketplace add addyosmani/agent-skills; /plugin install agent-skills@addy-agent-skills",
+        "codex": "codex plugin marketplace add addyosmani/agent-skills; codex plugin add agent-skills@agent-skills",
+        "gemini": "gemini skills install https://github.com/addyosmani/agent-skills.git --path skills"
+      },
+      "notes": "Installed 2026-12-07 at DSH user level (~/.dsh/skills, 26 skills linked). If GitHub SSH auth fails on Windows, set git config --global url.\"https://github.com/\".insteadOf git@github.com:"
+    },
+    {
+      "id": "cli-anything",
+      "name": "CLI-Anything",
+      "source": "https://github.com/HKUDS/CLI-Anything",
+      "subpath": null,
+      "catalog": "catalog/cli-anything.md",
+      "clone_path": "vendored/cli-anything",
+      "version": "main",
+      "license": "Apache-2.0",
+      "bucket": "shared",
+      "status": "indexed",
+      "skill_count": "generator copied to skills/cli-anything (HARNESS.md + 5 commands); upstream adds per-app skills",
+      "install": {
+        "claude_code": "/plugin marketplace add HKUDS/CLI-Anything; /plugin install cli-anything",
+        "cursor": "./cursor-plugin/scripts/install.ps1",
+        "skills_sh": "npx skills add HKUDS/CLI-Anything --skill <skill-name> -g -y",
+        "pip": "pip install cli-anything-hub"
+      },
+      "notes": "Primary value is the generator: /cli-anything turns a software path or repo into an agent-native CLI (7 phases, cli-anything-plugin/). Consumer track (cli-hub-meta-skill + cli-hub pkg) is secondary. Requires Python 3.10+; upstream software must be installed."
+    }
+  ]
 }
