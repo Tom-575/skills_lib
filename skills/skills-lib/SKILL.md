@@ -19,6 +19,8 @@ description: skills_lib skill 枢纽的统一入口。在任意项目安装或�
 - mattpocock/skills → `catalog/mattpocock-skills.md`
 - addyosmani/agent-skills → `catalog/addyosmani-agent-skills.md`
 - cli-anything → `catalog/cli-anything.md`（生成器已复制为自有 `skills/cli-anything`）
+- meta/astryx → `catalog/meta-astryx.md`（本地 `vendored/meta-astryx`）
+- cathrynlavery/diagram-design → `catalog/cathrynlavery-diagram-design.md`（本地 `vendored/cathrynlavery-diagram-design`）
 
 ## 操作分支
 

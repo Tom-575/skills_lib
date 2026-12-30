@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-18",
+  "updated": "2026-12-30",
   "defaults": {
     "clone_root": "vendored",
     "status": "indexed"
@@ -83,6 +83,44 @@
         "pip": "pip install cli-anything-hub"
       },
       "notes": "Primary value is the generator: /cli-anything turns a software path or repo into an agent-native CLI (7 phases, cli-anything-plugin/). Consumer track (cli-hub-meta-skill + cli-hub pkg) is secondary. Requires Python 3.10+; upstream software must be installed."
+    },
+    {
+      "id": "meta-astryx",
+      "name": "Astryx",
+      "source": "https://github.com/meta/astryx",
+      "subpath": "plugins/astryx",
+      "catalog": "catalog/meta-astryx.md",
+      "clone_path": "vendored/meta-astryx",
+      "version": "0.7.37",
+      "license": "MIT",
+      "bucket": "shared",
+      "status": "indexed",
+      "skill_count": "1 agent skill (plugins/astryx/skills/astryx) + CLI docs",
+      "install": {
+        "npm": "npm install @astryxdesign/core @astryxdesign/theme-neutral @stylexjs/stylex && npm install -D @astryxdesign/cli && npx @astryxdesign/cli init",
+        "npm_global": "npm i -g @astryxdesign/cli",
+        "claude_code": "/plugin marketplace add meta/astryx; /plugin install astryx@astryx",
+        "codex": "add meta/astryx as a marketplace and enable astryx@astryx"
+      },
+      "notes": "Repo is ~1.4GB (20k+ files); vendored clone is --depth 1 --filter=blob:none --sparse checking out only plugins/, .claude-plugin/, .agents/. Requires React 19+. Agent skill routes to the astryx CLI for component/template docs."
+    },
+    {
+      "id": "cathrynlavery-diagram-design",
+      "name": "Diagram Design",
+      "source": "https://github.com/cathrynlavery/diagram-design",
+      "subpath": "skills/diagram-design",
+      "catalog": "catalog/cathrynlavery-diagram-design.md",
+      "clone_path": "vendored/cathrynlavery-diagram-design",
+      "version": "2.6.298",
+      "license": "MIT",
+      "bucket": "shared",
+      "status": "indexed",
+      "skill_count": 1,
+      "install": {
+        "skills_sh": "npx skills add cathrynlavery/diagram-design",
+        "claude_code": "/plugin marketplace add cathrynlavery/diagram-design; /plugin install diagram-design@diagram-design"
+      },
+      "notes": "Single skill covering 54 diagram types as self-contained HTML+SVG; brand onboarding via profile; imports draw.io/Mermaid/Excalidraw/PlantUML; exports SVG/PNG/PDF. Skill scripts require Python. Vendored clone is sparse (skills/, commands/, plugin manifests)."
     }
   ]
 }
